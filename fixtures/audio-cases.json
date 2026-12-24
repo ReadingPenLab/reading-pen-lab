@@ -1,0 +1,8 @@
+[
+  {"id":"cover","hz":44100,"kbps":128,"mode":"joint_stereo"},
+  {"id":"story","hz":44100,"kbps":192,"mode":"stereo"},
+  {"id":"effect","hz":22050,"kbps":96,"mode":"joint_stereo"},
+  {"id":"short","hz":44100,"kbps":192,"mode":"stereo"},
+  {"id":"control","hz":44100,"kbps":192,"mode":"joint_stereo"},
+  {"id":"incomplete","hz":44100,"kbps":192}
+]

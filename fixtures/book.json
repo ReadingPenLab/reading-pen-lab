@@ -1,0 +1,7 @@
+{
+  "book": "demo-01",
+  "assets": {"c":"cover", "a":"leaf", "b":"rain", "s":"pause"},
+  "cover": ["c"],
+  "points": {"7":[["a"],["b"]], "71":[["a"]], "9001":[["s","b"]], "20":[[]]},
+  "play_all": ["a","s","b","a"]
+}

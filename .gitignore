@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.DS_Store
+*.bnl
+*.via
+*.wyt
+*.ap4
+*.chp
+*.mp3
+*.wav
+*.zip
+.env
